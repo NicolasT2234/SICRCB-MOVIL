@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- PDFs de reportes descargados por descargarYAbrirPdf() se guardan en cacheDir -->
+    <cache-path name="reportes_pdf" path="." />
+    <files-path name="files" path="." />
+</paths>

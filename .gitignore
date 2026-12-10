@@ -1,0 +1,34 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+build/
+app/build/
+gradlew.bat
+README.md
+
+# Herramientas y archivos de agentes IA
+.claude/
+.opencode/
+.antigravity/
+.gemini/
+AGENTS.md
+CLAUDE.md
+graphify*
+graphify-out/
+
+# Reportes, capturas y archivos sueltos en la raiz
+REPORTE_*.md
+opencode-environment-report.*
+/*.md
+/*.pdf
+/*.zip
+/*.png
+/*.jpg
+/*.jpeg
+captures/
+*.hprof
